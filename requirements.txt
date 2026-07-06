@@ -1,0 +1,6 @@
+langchain
+langchain-openai
+pydantic
+pydantic-settings
+rich
+python-dotenv
